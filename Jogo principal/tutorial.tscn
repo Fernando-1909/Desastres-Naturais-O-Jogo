@@ -3,6 +3,11 @@
 [ext_resource type="Script" uid="uid://dm1ubylkgm4je" path="res://Jogo principal/Scripts/Scripts cenas/tutorial.gd" id="1_3dcgh"]
 [ext_resource type="PackedScene" uid="uid://l4ep5qwntoxq" path="res://Jogo principal/UI/dialogue_manager.tscn" id="2_e23xa"]
 [ext_resource type="Texture2D" uid="uid://dsfy2c66dx7l0" path="res://Jogo principal/UI/Assets/Victory.png" id="2_ks8gi"]
+[ext_resource type="Texture2D" uid="uid://5208k37kpkp7" path="res://Jogo principal/UI/Assets/allmenusprites.png" id="4_o32b3"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4s866"]
+atlas = ExtResource("4_o32b3")
+region = Rect2(0, 0, 290, 205)
 
 [node name="Tutorial" type="Node2D" unique_id=1721329215]
 script = ExtResource("1_3dcgh")
@@ -17,10 +22,10 @@ texture = ExtResource("2_ks8gi")
 [node name="TutorialUI" type="CanvasLayer" parent="." unique_id=845331070]
 
 [node name="TutorialTile" type="TextureRect" parent="TutorialUI" unique_id=1709979302]
-visible = false
 offset_left = 811.0
 offset_top = 100.0
 offset_right = 1061.0
 offset_bottom = 350.0
+texture = SubResource("AtlasTexture_4s866")
 expand_mode = 1
 stretch_mode = 5

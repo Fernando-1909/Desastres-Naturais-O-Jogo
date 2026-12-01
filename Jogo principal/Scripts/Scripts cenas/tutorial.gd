@@ -14,17 +14,16 @@ const TILES := {
 	"alerta": "res://Jogo principal/UI/Assets/alerta.png",
 
 	# ---------------------------------------------------------------
-	# ATENÇÃO: allmenusprites.png é um SPRITESHEET (várias imagens numa
-	# imagem só). As coordenadas abaixo (Rect2(x, y, largura, altura)) são
-	# PLACEHOLDER — preciso que você me diga o retângulo real de cada ícone
-	# dentro do arquivo (ou me mande o .png que eu descubro certinho).
-	# Até ajustar, essas 5 entradas vão mostrar o pedaço ERRADO da imagem.
+	# allmenusprites.png é um SPRITESHEET. Cada ícone é um recorte
+	# Rect2(x, y, largura, altura) dentro da imagem.
 	# ---------------------------------------------------------------
-	"icone_populacao": {"path": "res://Jogo principal/UI/Assets/allmenusprites.png", "region": Rect2(0, 0, 32, 32)},
-	"icone_desabrigados": {"path": "res://Jogo principal/UI/Assets/allmenusprites.png", "region": Rect2(32, 0, 32, 32)},
-	"icone_dinheiro": {"path": "res://Jogo principal/UI/Assets/allmenusprites.png", "region": Rect2(64, 0, 32, 32)},
-	"icone_popularidade": {"path": "res://Jogo principal/UI/Assets/allmenusprites.png", "region": Rect2(96, 0, 32, 32)},
-	"icone_pular_turno": {"path": "res://Jogo principal/UI/Assets/allmenusprites.png", "region": Rect2(128, 0, 32, 32)},
+	"icone_pular_turno": {"path": "res://Jogo principal/UI/Assets/allmenusprites.png", "region": Rect2(51, 0, 56, 37.5)},
+	"icone_pausa": {"path": "res://Jogo principal/UI/Assets/allmenusprites.png", "region": Rect2(157, 0, 55, 37.5)},
+	"icone_populacao": {"path": "res://Jogo principal/UI/Assets/allmenusprites.png", "region": Rect2(-10, 45, 55, 37.5)},
+	"icone_popularidade": {"path": "res://Jogo principal/UI/Assets/allmenusprites.png", "region": Rect2(-1, 85, 36, 37.5)},
+	"icone_dinheiro": {"path": "res://Jogo principal/UI/Assets/allmenusprites.png", "region": Rect2(1, 125, 36, 37.5)},
+	"icone_desabrigados": {"path": "res://Jogo principal/UI/Assets/allmenusprites.png", "region": Rect2(1, 165, 36, 37.5)},
+	"icone_turnos": {"path": "res://Jogo principal/UI/Assets/allmenusprites.png", "region": Rect2(152, 164, 36, 37.5)},
 }
 
 
@@ -50,6 +49,7 @@ const TUTORIAL_IMAGES := {
 
 	"tutorial_13": "prefeitura",
 	"tutorial_14": "prefeitura",
+	"tutorial_14b": "prefeitura",
 
 	"tutorial_15": "alerta",
 	"tutorial_16": "alerta",

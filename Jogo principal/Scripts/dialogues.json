@@ -173,6 +173,11 @@
 	"tutorial_14": {
 	  "autor": "TESOUREIRO",
 	  "texto_chave": "TXT_TUTORIAL_14",
+	  "proximo": "tutorial_14b"
+	},
+	"tutorial_14b": {
+	  "autor": "SECRETARIA",
+	  "texto_chave": "TXT_TUTORIAL_14B",
 	  "proximo": "tutorial_15"
 	},
 	"tutorial_15": {
