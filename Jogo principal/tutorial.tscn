@@ -22,6 +22,7 @@ texture = ExtResource("2_ks8gi")
 [node name="TutorialUI" type="CanvasLayer" parent="." unique_id=845331070]
 
 [node name="TutorialTile" type="TextureRect" parent="TutorialUI" unique_id=1709979302]
+visible = false
 offset_left = 811.0
 offset_top = 100.0
 offset_right = 1061.0
